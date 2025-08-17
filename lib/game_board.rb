@@ -1,3 +1,5 @@
+# frozen_string_literal: true
+
 require_relative 'crosses'
 require_relative 'noughts'
 require_relative 'game'
