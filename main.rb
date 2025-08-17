@@ -1,5 +1,3 @@
-# frozen_string_literal: true
-
 require './lib/crosses'
 require './lib/noughts'
 require './lib/game'

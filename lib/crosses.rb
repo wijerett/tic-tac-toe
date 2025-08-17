@@ -1,5 +1,3 @@
-# frozen_string_literal: true
-
 require_relative 'game'
 require_relative 'noughts'
 require_relative 'game_board'
@@ -11,7 +9,7 @@ class Crosses
     puts @table = Array.new(3) { Array.new(3) }
   end
 
-  def self.playerX
+  def self.player_x
     'X'
   end
 end
